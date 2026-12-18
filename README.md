@@ -1,0 +1,1 @@
+objectif : résoudre ax^2 + bx + c = 0 en Python avec une démarche TDD.

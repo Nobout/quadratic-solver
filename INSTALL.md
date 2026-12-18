@@ -1,0 +1,1 @@
+prérequis : Python 3.10+, Git, création/activation du venv (sous windows : créer "python3 -m venv .venv" et activer ".venv\Scripts\Activate.ps1"), pip install -r requirements.txt et lancement de pytest -v
